@@ -6,6 +6,26 @@ All project spec, content, and styling notes are in `project-spec.md`.
 
 ## BUILD LOG
 
+### Session 12 — 2026-11-19
+
+**Completed**
+
+* Workshop dates updated to the confirmed schedule: 10 weeks, February 2 – April 13, 2027 (mixer on Feb 2, feedback session on Apr 13, both 11am–1pm, all online). Replaces "end of January – mid April" and "12-week" everywhere.
+* `beyondsurveys/measurement101.html` — hero line now "Running live February 2 – April 13, 2027 · online only"; "When" box says "February 2 to April 13, 2027"; time commitment says "for the 10-week duration" (hours per week unchanged at 2–3).
+* `beyondsurveys/learning.html` — card title "(Feb–Apr 2027)", card text and thumbnail alt text use the exact dates.
+* `assets/Measurement101Page.png` — thumbnail retaken, since the old image had the old dates baked in.
+
+**Design decisions**
+
+* Mixer and feedback session (Feb 2 and Apr 13, 11am–1pm) are deliberately NOT on the page yet. Greta may add them after the Nov 23 info session.
+* The printed poster still says "Jan-Apr 2027"; Greta is fine leaving it.
+
+**Still in progress / needs attention**
+
+* Everything open from Session 11 still applies (post-info-session update, restoring the new content link, QR code in the presenting photo).
+
+---
+
 ### Session 11 — 2026-11-02
 
 **Completed**

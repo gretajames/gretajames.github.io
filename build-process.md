@@ -374,7 +374,7 @@ The form has more fields than the standard enquiry form: organization descriptio
 
 ### Measurement 101 workshop page (`beyondsurveys/measurement101.html`)
 
-A standalone page announcing the Jan–Apr 2027 Measurement 101 workshop. Its address, `gretajames.ca/beyondsurveys/measurement101.html`, is printed on the M4C poster, so **do not rename or move this file**. Like `inkind.html`, it is not in the navbar. Visitors arrive from the poster or from the "Upcoming: Measurement 101 Workshop" card on the Learning Resources page. It has the normal navbar (no item highlighted) and a "← Back to Beyond Surveys home" link.
+A standalone page announcing the Measurement 101 workshop (10 weeks, February 2 – April 13, 2027). Its address, `gretajames.ca/beyondsurveys/measurement101.html`, is printed on the M4C poster, so **do not rename or move this file**. Like `inkind.html`, it is not in the navbar. Visitors arrive from the poster or from the "Upcoming: Measurement 101 Workshop" card on the Learning Resources page. It has the normal navbar (no item highlighted) and a "← Back to Beyond Surveys home" link.
 
 **Sections, top to bottom**
 
@@ -492,4 +492,5 @@ Before the site goes live, you will need to:
 | 5 | 2026-05-05 | Beyond Surveys home page reworked (two-column intro, enlarged heading, CTA banner, approach section redesigned). Container widened to 1040px. Learning Resources page rebuilt (ribbon banner, video grid). |
 | 6 | 2026-05-06 | Services page redesigned: parchment/scroll card aesthetic, hero banner, tap-to-expand cards, Path terminology, In-Kind image. |
 | 7 | 2026-05-07 | Granter's Academy coming soon page built. Hub and GA container widened to 1040px. Services page links, intro, and card equal-height JS updated. Work With Me stripped to form only with new checkbox question. |
+| 12 | 2026-11-19 | Measurement 101 dates updated to Feb 2 – Apr 13, 2027 (10 weeks) on the workshop page and Learning Resources card; thumbnail retaken. |
 | 11 | 2026-11-02 | Measurement 101 workshop page (`measurement101.html`) built for the M4C poster URL. Old Measurement 101 card on Learning Resources replaced with an announcement linking to it. |

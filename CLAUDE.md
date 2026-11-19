@@ -52,7 +52,7 @@ All Beyond Surveys pages load `beyondsurveys/style.css` as their first styleshee
 
 > **Sync warning:** Update this section during every session wrap-up. It mirrors the most recent BUILD LOG entry in `project-notes.md` — keep them in sync.
 
-As of Session 11 (2026-11-02):
+As of Session 12 (2026-11-19):
 
 | File | Status |
 |------|--------|
@@ -61,7 +61,7 @@ As of Session 11 (2026-11-02):
 | `beyondsurveys/index.html` | Complete including SVG lifecycle graphic |
 | `beyondsurveys/services.html` | Complete |
 | `beyondsurveys/learning.html` | Complete — old Measurement 101 card replaced with an announcement linking to `measurement101.html` (old Google Sites link intentionally removed, outdated); thumbnail is a screenshot of the new page (`assets/Measurement101Page.png`) |
-| `beyondsurveys/measurement101.html` | Draft complete (Session 11) — standalone page for the Jan–Apr 2027 workshop, URL printed on the M4C poster; not in navbar. Update after Nov 23, 2026 info session (recording link) |
+| `beyondsurveys/measurement101.html` | Draft complete (Session 11) — standalone page for the Feb 2 – Apr 13, 2027 workshop (10 weeks), URL printed on the M4C poster; not in navbar. Update after Nov 23, 2026 info session (recording link) |
 | `beyondsurveys/portfolio.html` | Complete — permission notice removed from Food Bank card; Housing card hidden (video pending); expand/collapse click hints added |
 | `beyondsurveys/workwithme.html` | Stripped to form only — may want a brief intro line above the form heading |
 | `beyondsurveys/inkind.html` | Complete (standalone, not in navbar) |
