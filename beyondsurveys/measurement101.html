@@ -55,14 +55,86 @@
       max-width: 680px;
       margin-bottom: 1.25rem;
     }
-    .btn.btn-wide {
-      display: block;
-      width: 100%;
-      text-align: center;
-      font-size: 2.2rem;
-      font-weight: bold;
-      padding: 1.3rem 1.5rem;
+    /* Two large side-by-side step buttons: watch first, then register */
+    .cta-row {
+      display: flex;
+      gap: 1.25rem;
       margin-top: 1.5rem;
+    }
+    .cta {
+      flex: 1 1 0;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
+      color: #fff;
+      padding: 1.1rem 1rem;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+    .cta-watch { background: var(--green); }
+    .cta-register { background: var(--deep-brown); }
+    .cta:hover { background: var(--ink); color: #fff; }
+    .cta-step {
+      font-family: 'Patrick Hand', cursive;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      opacity: 0.9;
+    }
+    .cta-label {
+      font-size: 1.7rem;
+      font-weight: bold;
+      line-height: 1.3;
+    }
+    /* Info-session recording: video left, bullets right; sits on the plain parchment background */
+    .recording { margin-top: 2.5rem; scroll-margin-top: 70px; }
+    .hero .recording h2 {
+      font-size: 1.6rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+    .recording-cols {
+      display: flex;
+      gap: 2.5rem;
+      align-items: flex-start;
+    }
+    .video-embed {
+      flex: 1.5 1 0;
+      min-width: 0;
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #1a1a1a;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .video-embed iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .recording-text { flex: 1 1 0; min-width: 0; }
+    .recording-text h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
+    .recording-text ul { padding-left: 1.2rem; }
+    .recording-text li { margin-bottom: 0.4rem; font-size: 0.97rem; }
+    /* "Important" note in the wine colour, no box, directly under the video */
+    .hero .important {
+      margin: 1.5rem 0 0;
+      max-width: none;
+      color: #7A3048;
+      font-family: 'Patrick Hand', cursive; /* same font as the "Running live" dates line */
+      line-height: 1.4;
+      /* One line on desktop: the text is about 41.6em wide, so the size shrinks with the window
+         (capped at 1.45rem) and justify below stretches the spaces so the last word ends exactly
+         at the right edge of the Step 2 button. Phones fall back to normal wrapping. */
+      font-size: clamp(0.9rem, calc((100vw - 3.5rem) / 42.5), 1.45rem);
+    }
+    @media (min-width: 700px) {
+      .hero .important { text-align: justify; text-align-last: justify; }
     }
 
     /* Text left, photo top right */
@@ -126,42 +198,6 @@
     }
     .step-card p { font-size: 0.95rem; line-height: 1.65; }
 
-    /* ── Info session block (cream band, amber borders like the home CTA) ── */
-    .info-band {
-      background: var(--cream);
-      border-top: 2px solid var(--amber);
-      border-bottom: 2px solid var(--amber);
-      padding: 3rem 0;
-    }
-    .info-band h2 { font-size: 1.7rem; font-weight: normal; margin-bottom: 0.4rem; }
-    .info-when {
-      font-family: 'Patrick Hand', cursive;
-      font-size: 1.5rem;
-      color: var(--green);
-      margin-bottom: 1.25rem;
-    }
-    .info-cols {
-      display: flex;
-      gap: 2.5rem;
-      align-items: flex-start;
-    }
-    .info-cols > div { flex: 1 1 0; min-width: 0; }
-    .info-cols h3 { font-size: 1rem; margin-bottom: 0.5rem; }
-    .info-cols ul { padding-left: 1.2rem; }
-    .info-cols li { margin-bottom: 0.35rem; font-size: 0.97rem; }
-    .info-note {
-      margin-top: 1.5rem;
-      font-size: 0.93rem;
-      font-style: italic;
-    }
-    .important {
-      margin-top: 1.5rem;
-      background: var(--parchment);
-      border-left: 4px solid #7A3048;
-      padding: 0.9rem 1.2rem;
-      font-size: 0.97rem;
-    }
-
     /* ── Details (what you get, time, cost) ── */
     .facts {
       display: grid;
@@ -211,7 +247,8 @@
     @media (max-width: 760px) {
       .steps { grid-template-columns: 1fr; }
       .facts { grid-template-columns: 1fr; }
-      .info-cols, .past-layout, .hero-layout { flex-direction: column; }
+      .past-layout, .hero-layout, .cta-row, .recording-cols { flex-direction: column; }
+      .video-embed { flex: none; width: 100%; }
       .hero-photo { flex: none; width: 100%; }
     }
     @media (max-width: 560px) {
@@ -257,17 +294,43 @@
         <img src="../assets/working with laptop.jpg" alt="Five people gathered around a laptop, smiling and talking through a project" />
       </div>
     </div>
-    <!-- Full-width sign-up button directly below the text and photo.
-         Google Form: info-session sign-up and recording request -->
-    <div class="container">
-      <a class="btn btn-wide" href="https://docs.google.com/forms/d/e/1FAIpQLScDg8DVbL_fUzUZYh0UVfgW4oFzEUHMk2LGDRlDhkWNSwTFhg/viewform?usp=header" target="_blank" rel="noopener noreferrer">Register for the info session →</a>
+    <!-- Two full-width steps directly below the text and photo: watch first, then register.
+         Step 1 scrolls down to the recording below. Step 2: workshop registration Google Form. -->
+    <div class="container cta-row">
+      <a class="cta cta-watch" href="#info-session-recording">
+        <span class="cta-step">Step 1</span>
+        <span class="cta-label">Watch the info-session below</span>
+      </a>
+      <a class="cta cta-register" href="https://docs.google.com/forms/d/e/1FAIpQLScS503QaozhyM141DfKDtvFcohbQ-g22WVrgceiupcjMkKN0g/viewform?usp=header" target="_blank" rel="noopener noreferrer">
+        <span class="cta-step">Step 2 · after watching</span>
+        <span class="cta-label">Register for the workshop →</span>
+      </a>
+    </div>
+    <!-- Info-session recording: embedded YouTube player (left), what it explains (right) -->
+    <div class="container recording" id="info-session-recording">
+      <h2>Info-session recording</h2>
+      <div class="recording-cols">
+        <div class="video-embed">
+          <iframe src="https://www.youtube-nocookie.com/embed/IN7KyTau8mY" title="Info-session recording" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="recording-text">
+          <h3>The info session explains:</h3>
+          <ul>
+            <li>The content and structure of the workshop</li>
+            <li>When the workshop will occur and the time commitment involved</li>
+            <li>What outcomes you can expect from participating</li>
+            <li>How to register and the cost</li>
+          </ul>
+        </div>
+      </div>
+      <p class="important"><strong>Important:</strong> Interested organizations need to watch the info session recording prior to registering for the workshop.</p>
     </div>
   </section>
 
   <!-- ────────────────────────────────────────────────────────────
        THREE STEPS
   ─────────────────────────────────────────────────────────────── -->
-  <section class="section" style="padding-top:0">
+  <section class="section">
     <div class="container">
       <h2>How the workshop works</h2>
       <div class="steps">
@@ -287,37 +350,6 @@
           <p>Each organization is paired with a graduate student skilled in measurement who supports you every step of the way.</p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ────────────────────────────────────────────────────────────
-       INFO SESSION
-  ─────────────────────────────────────────────────────────────── -->
-  <section class="info-band" id="info-session">
-    <div class="container">
-      <h2>Register for the info session</h2>
-      <p class="info-when">November 23 at 12:00pm EST (UTC−5) · 30 minutes · online</p>
-
-      <div class="info-cols">
-        <div>
-          <h3>The info session will explain:</h3>
-          <ul>
-            <li>The content and structure of the workshop</li>
-            <li>When the workshop will occur and the time commitment involved</li>
-            <li>What outcomes you can expect from participating</li>
-            <li>How to register and the cost</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Can't attend live?</h3>
-          <p>Use the same form to receive a recorded copy of the info session.</p>
-          <p style="margin-top:1.1rem">
-            <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScDg8DVbL_fUzUZYh0UVfgW4oFzEUHMk2LGDRlDhkWNSwTFhg/viewform?usp=header" target="_blank" rel="noopener noreferrer">Register for the info session →</a>
-          </p>
-        </div>
-      </div>
-
-      <p class="important"><strong>Important:</strong> The registration link for the workshop itself will be shared during the info session. Interested organizations need to attend the info session or watch the recording prior to registering for the workshop.</p>
     </div>
   </section>
 

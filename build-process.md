@@ -378,14 +378,14 @@ A standalone page announcing the Measurement 101 workshop (10 weeks, February 2 
 
 **Sections, top to bottom**
 
-- **Hero:** a two-column row (`.hero-layout`) with the heading, dates and intro text on the left and a photo on the right. The small "Measurement for Change · Online workshop" label sits above the row so the top of the photo lines up with the heading. Below the row is a full-width green button (`.btn.btn-wide`) that links to the Google Form.
+- **Hero:** a two-column row (`.hero-layout`) with the heading, dates and intro text on the left and a photo on the right. The small "Measurement for Change · Online workshop" label sits above the row so the top of the photo lines up with the heading. Below the row are the step buttons, the recording and the Important note (see next item).
 - **How the workshop works:** three cream cards (`.steps`) copied from the poster: hands-on training, apply the learnings, 1:1 graduate student guidance.
-- **Info session band:** a cream band with amber borders (`.info-band`) containing the date and time, what the session covers, a second register button, and the "Important" box (`.important`, burgundy left border).
+- **Step buttons, recording and Important note:** under the hero text and photo, two large side-by-side buttons (`.cta-row`). "Step 1: Watch the info-session below" (green) scrolls down to the recording. "Step 2 · after watching: Register for the workshop" (brown) opens the workshop registration Google Form. They stack on phones. Below them is the "Info-session recording" row (`.recording`): the embedded YouTube player on the left (`.video-embed`) and the "The info session explains" bullets on the right. Under it, the "Important" line (`.important`) is plain wine-coloured text (Patrick Hand, same font as the dates line) on the page background, kept to a single line whose last word ends at the right edge of the Step 2 button (the font size shrinks with the window and the spacing is justified; on phones it wraps normally), saying to watch the recording before registering.
 - **The details:** four short facts (`.facts`): when, time commitment, cost, what you leave with.
 - **Past participants:** the pilot summary, two pull quotes (`blockquote.quote`) and a classroom photo.
 - **Questions:** the M4C email and the "Offered by Greta James in collaboration with Measurement 4 Change" line.
 
-**Wording rule:** every button says "Register for the info session", never "Join", so nobody thinks it is a meeting link. The one Google Form handles both the live info session and the recording request.
+**Order rule:** visitors should watch the info session recording before registering, so the page always shows Step 1 (watch) before Step 2 (register). A static page can't lock the register button, so the order and the Important box carry the message. Before the info session happened (Sessions 11 and 12) the page had a single large button that said "Register for the info session" and pointed at a different Google Form; that form is no longer linked.
 
 **Photos:** `assets/working with laptop.jpg` (hero) and `assets/presenting program design 101 - web.jpg` (past participants, bottom of page). Both are 1400px-wide web copies of much larger originals (5.9MB and 8.8MB), which are kept in `assets/` locally but not committed. Large photos slow the page down, so shrink any new photo to about 1400px wide before adding it.
 
@@ -398,13 +398,16 @@ A standalone page announcing the Measurement 101 workshop (10 weeks, February 2 
 ## How to make common changes
 
 ### Update the Measurement 101 workshop details
-Open `beyondsurveys/measurement101.html`. The info session date and time are in `<p class="info-when">`. The cost, time commitment and eligibility text are inside the `.facts` block under "The details". The eligibility sentence also appears in the hero (`.hero-text`), so change it in both places. Search for "UTC" to find the time zone wording.
+Open `beyondsurveys/measurement101.html`. The info session recording date is in `<p class="info-when">`. The cost, time commitment and eligibility text are inside the `.facts` block under "The details". The eligibility sentence also appears in the hero (`.hero-text`), so change it in both places. Search for "UTC" to find the time zone wording.
 
-### Change the Google Form link on the Measurement 101 page
-Search for `docs.google.com/forms` in `beyondsurveys/measurement101.html`. The link appears twice (hero button and info session band). Change both.
+### Change the workshop registration link on the Measurement 101 page
+Search for `docs.google.com/forms` in `beyondsurveys/measurement101.html`. The registration link appears once (the Step 2 "Register for the workshop" button in the hero). Change it there.
 
-### After the November 23 info session
-In `beyondsurveys/measurement101.html`, change the two button labels and the "Register for the info session" heading to point at the recording (or the workshop registration link, once it is shared), and update the date line to past tense.
+### Change the info session video
+In `beyondsurveys/measurement101.html`, search for `IN7KyTau8mY` (the YouTube video ID). It appears once, in the embedded player's `<iframe src=...>`. Replace it with the new video's ID (the part after `youtu.be/` or `?v=`).
+
+### Close registration
+When registration closes, change the Step 2 button (in the hero) to a short "Registration is closed" message and remove the form link.
 
 ### Restore a link to the new Measurement 101 content
 In `beyondsurveys/learning.html`, find the comment "Measurement 101 Workshop — announcement of the upcoming workshop". Update the card text and add the new content's link. The old Google Sites address is saved in that comment.

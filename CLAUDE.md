@@ -52,7 +52,7 @@ All Beyond Surveys pages load `beyondsurveys/style.css` as their first styleshee
 
 > **Sync warning:** Update this section during every session wrap-up. It mirrors the most recent BUILD LOG entry in `project-notes.md` — keep them in sync.
 
-As of Session 12 (2026-11-19):
+As of Session 13 (2026-11-23):
 
 | File | Status |
 |------|--------|
@@ -61,7 +61,7 @@ As of Session 12 (2026-11-19):
 | `beyondsurveys/index.html` | Complete including SVG lifecycle graphic |
 | `beyondsurveys/services.html` | Complete |
 | `beyondsurveys/learning.html` | Complete — old Measurement 101 card replaced with an announcement linking to `measurement101.html` (old Google Sites link intentionally removed, outdated); thumbnail is a screenshot of the new page (`assets/Measurement101Page.png`) |
-| `beyondsurveys/measurement101.html` | Draft complete (Session 11) — standalone page for the Feb 2 – Apr 13, 2027 workshop (10 weeks), URL printed on the M4C poster; not in navbar. Update after Nov 23, 2026 info session (recording link) |
+| `beyondsurveys/measurement101.html` | Complete (Session 13) — standalone page for the Feb 2 – Apr 13, 2027 workshop (10 weeks), URL printed on the M4C poster; not in navbar. Two-step flow: Step 1 button scrolls to the embedded info-session recording, Step 2 button opens the workshop registration Google Form, Important note below the recording |
 | `beyondsurveys/portfolio.html` | Complete — permission notice removed from Food Bank card; Housing card hidden (video pending); expand/collapse click hints added |
 | `beyondsurveys/workwithme.html` | Stripped to form only — may want a brief intro line above the form heading |
 | `beyondsurveys/inkind.html` | Complete (standalone, not in navbar) |
@@ -71,7 +71,7 @@ As of Session 12 (2026-11-19):
 
 ## Next Session Prompt
 
-- After the Nov 23, 2026 info session: update `beyondsurveys/measurement101.html` (recording link / past tense). When new Measurement 101 content exists, restore a link to it on `learning.html`.
+- Optionally add the mixer (Feb 2) and feedback session (Apr 13), both 11am–1pm, to `beyondsurveys/measurement101.html`. When new Measurement 101 content exists, restore a link to it on `learning.html`.
 - `index.html` (hub) and `impactdashboard.html` have uncommitted changes from separate work — check with Greta before committing them.
 - `beyondsurveys/workwithme.html` is now just the Get in Touch form. Consider whether to add a brief title or intro sentence above the form heading to orient visitors who land there directly.
 - Granter's Academy tagline: add `<p class="hero-tagline">` in `grantersacademy/index.html` when a tagline is ready (CSS stub already commented in the file).

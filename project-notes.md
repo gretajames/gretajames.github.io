@@ -6,6 +6,31 @@ All project spec, content, and styling notes are in `project-spec.md`.
 
 ## BUILD LOG
 
+### Session 13 — 2026-11-23
+
+**Completed**
+
+* `beyondsurveys/measurement101.html` — info session has happened, so the page now sends visitors through two steps: watch the recording, then register.
+  * Hero: two large side-by-side buttons under the intro text and photo (`.cta-row`): "Step 1 — Watch the info-session below" (green, scrolls down to the recording) and "Step 2 · after watching — Register for the workshop →" (brown, opens the workshop registration Google Form). They stack on mobile.
+  * Below the buttons, still in the hero: an "Info-session recording" heading, the embedded YouTube player (youtube-nocookie, `https://youtu.be/IN7KyTau8mY`) on the left and "The info session explains" bullets on the right, then an "Important" line in the wine colour (#7A3048) on the plain parchment background, no box, set in Patrick Hand (same font as the dates line) on a single line that ends exactly at the right edge of the Step 2 button (font size = clamp(0.9rem, (100vw - 3.5rem) / 42.5, 1.45rem) plus justified spacing; phones wrap normally). The Info-session recording heading is bold: interested organizations need to watch the info session recording prior to registering for the workshop.
+  * Removed: the old "Register for the info session" button and form link, the "Can't attend live?" box, and the "registration link will be shared at the info session" wording.
+  * Iteration history in the same session: (1) buttons plus a separate beige band with banner headings above "How the workshop works"; (2) buttons only with an Important box; (3) current version, buttons plus a compact recording row. Greta wanted less duplication and clutter, and the recording visible on the page.
+* `beyondsurveys/learning.html` — card link now reads "Watch the info session and register →".
+* `assets/Measurement101Page.png` — thumbnail retaken because the hero changed.
+
+**Design decisions**
+
+* The video is embedded (so people can watch without leaving the page) with the title "Info-session recording". No recording date is shown. A static page can't stop someone clicking Register first, so Step 2 is labelled "after watching".
+* Workshop registration form: `https://docs.google.com/forms/d/e/1FAIpQLScS503QaozhyM141DfKDtvFcohbQ-g22WVrgceiupcjMkKN0g/viewform?usp=header` (appears once, on the Step 2 button). The old info-session form is no longer linked anywhere.
+* The registration button cannot be locked until the video is watched (static site); the page relies on the Step 1 / Step 2 order, the "after watching" label and the Important box.
+**Still in progress / needs attention**
+
+* Mixer and feedback session details (Feb 2 and Apr 13, 11am–1pm) can still be added to the "When" box.
+* If there is a registration deadline or capacity limit, add it near the Step 2 button.
+* Restore a link to the new Measurement 101 content on `learning.html` when it exists (earlier open items still apply).
+
+---
+
 ### Session 12 — 2026-11-19
 
 **Completed**

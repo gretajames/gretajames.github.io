@@ -682,7 +682,7 @@ Google Form: https://docs.google.com/forms/d/e/1FAIpQLSdKaW1pP4r-7bMNSxTxy89xDtk
 
 `beyondsurveys/measurement101.html` — added Session 11. Standalone page (not in navbar) at the URL printed on the M4C Winter 2027 poster; do not rename. Announces the online Measurement 101 workshop (Feb 2 – Apr 13, 2027, 10 weeks) and sends visitors to a Google Form to register for the Nov 23, 2026 info session (or request the recording). Uses the shared palette and `style.css`. Full content and decisions are in the Session 11 entry of `project-notes.md`; component notes are in `build-process.md`.
 
-Key rules: buttons say "Register for the info session" (never "Join"); the workshop registration link is shared at the info session, so the page does not link to it; the old Google Sites Measurement 101 content is intentionally not linked anywhere.
+Key rules (updated Session 13, after the Nov 23 info session): the page is a two-step flow, two hero buttons, Step 1 scrolls to the embedded info-session recording (YouTube IN7KyTau8mY) and Step 2 opens the workshop registration Google Form; a wine-coloured Important line under the recording says to watch before registering; the old Google Sites Measurement 101 content is intentionally not linked anywhere.
 
 ---
 
