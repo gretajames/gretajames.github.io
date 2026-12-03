@@ -684,6 +684,8 @@ Google Form: https://docs.google.com/forms/d/e/1FAIpQLSdKaW1pP4r-7bMNSxTxy89xDtk
 
 Key rules (updated Session 13, after the Nov 23 info session): the page is a two-step flow, two hero buttons, Step 1 scrolls to the embedded info-session recording (YouTube IN7KyTau8mY) and Step 2 opens the workshop registration Google Form; a wine-coloured Important line under the recording says to watch before registering; the old Google Sites Measurement 101 content is intentionally not linked anywhere.
 
+Session 14: the workshop now has two pages. `measurement101.html` is the organization page (poster URL). `measurement101-students.html` is the student ("research partner") page, sent out manually and not linked from the site. A cream banner at the top of each page shows who it is for and links to the other page. Student page: Step 2 "Apply to volunteer" (https://forms.gle/8Mb6SAZSKmbAbB3j9), student info-session video (YouTube ygw2HOFwTq0), cost "a volunteer opportunity for students", 3-5 hours per week, eligibility = graduate students or recent graduates in education, psychology, social work, health sciences or related fields with experimental design experience. Deadline for both audiences: December 17, 2026.
+
 ---
 
 ## 15. FUTURE ADDITIONS (not in scope for initial build)

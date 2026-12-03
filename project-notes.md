@@ -6,6 +6,27 @@ All project spec, content, and styling notes are in `project-spec.md`.
 
 ## BUILD LOG
 
+### Session 14 — 2026-12-02 to 2026-12-03
+
+**Completed**
+
+* Workshop page split into two pages (an organization/student switch on one page proved too easy to get wrong):
+  * `beyondsurveys/measurement101.html` — the organization page (the poster URL; the Learning Resources card still links here).
+  * `beyondsurveys/measurement101-students.html` — NEW student page ("research partners"). Greta sends this link out manually; it is not linked from the Learning Resources page.
+  * Both pages have a cream banner under the heading/dates line: a dark tab saying who the page is for ("For non-profit organizations" / "For research partners (graduate students)") and a link to the other page ("Not an organization? Apply as a research partner (graduate student) here →" / "Not a research partner? Register as an organization here →"). Classes: `.aud-banner`, `.aud-current`, `.aud-other`. The earlier JavaScript switch and `data-for` markers were removed.
+  * Both pages: heading, dates, banner, then intro/eligibility/deadline text with the photo on the right. Deadline: "organizations register and students apply by December 17, 2026." Eligibility: "non-profits, graduate students and recent graduates globally" plus the Toronto time zone rule. Step card 3: "1:1 organization and student partnerships".
+  * Organization page: Step 2 "Register for the workshop →", info-session recording (YouTube `IN7KyTau8mY`),  cost, 2–3 hours per week, organization quotes.
+  * Student page: Step 2 "Apply to volunteer →" (`https://forms.gle/8Mb6SAZSKmbAbB3j9`), student recording (YouTube `ygw2HOFwTq0`), "Who can apply" fact (graduate students or recent graduates in education, psychology, social work, health sciences or related field, with experimental design experience), 3–5 hours per week, "This is a volunteer opportunity for students.", two student quotes (attributed "Past student participant"; typo "oppurtunity" corrected).
+* `beyondsurveys/learning.html` — card text mentions graduate students and says "register".
+* `assets/Measurement101Page.png` — thumbnail retaken (shows the banner on the organization page).
+
+**Still in progress / needs attention**
+
+* Committed and pushed 2026-12-03. `index.html` (impact dashboard teaser) and `impactdashboard.html` are separate work and were left uncommitted.
+* The student bullets beside the video were my guess; Greta said "correct for now". Check them against the recorded video.
+* The deadline year (2026) is inferred; the page shows no time of day.
+* Any shared wording change (dates, eligibility, deadline, photo) must now be made in both pages.
+---
 ### Session 13 — 2026-11-23
 
 **Completed**

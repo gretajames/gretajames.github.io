@@ -52,7 +52,7 @@ All Beyond Surveys pages load `beyondsurveys/style.css` as their first styleshee
 
 > **Sync warning:** Update this section during every session wrap-up. It mirrors the most recent BUILD LOG entry in `project-notes.md` — keep them in sync.
 
-As of Session 13 (2026-11-23):
+As of Session 14 (2026-12-03, separate student page committed):
 
 | File | Status |
 |------|--------|
@@ -61,7 +61,8 @@ As of Session 13 (2026-11-23):
 | `beyondsurveys/index.html` | Complete including SVG lifecycle graphic |
 | `beyondsurveys/services.html` | Complete |
 | `beyondsurveys/learning.html` | Complete — old Measurement 101 card replaced with an announcement linking to `measurement101.html` (old Google Sites link intentionally removed, outdated); thumbnail is a screenshot of the new page (`assets/Measurement101Page.png`) |
-| `beyondsurveys/measurement101.html` | Complete (Session 13) — standalone page for the Feb 2 – Apr 13, 2027 workshop (10 weeks), URL printed on the M4C poster; not in navbar. Two-step flow: Step 1 button scrolls to the embedded info-session recording, Step 2 button opens the workshop registration Google Form, Important note below the recording |
+| `beyondsurveys/measurement101.html` | Complete (Session 13) — standalone page for the Feb 2 – Apr 13, 2027 workshop (10 weeks), URL printed on the M4C poster; not in navbar. Organization page; links to the student page via a banner. Two-step flow: Step 1 button scrolls to the embedded info-session recording, Step 2 button opens the workshop registration Google Form, Important note below the recording |
+| `beyondsurveys/measurement101-students.html` | Complete (Session 14) — student ("research partner") version of the workshop page; Apply to volunteer form, student video, linked manually (not from other pages) |
 | `beyondsurveys/portfolio.html` | Complete — permission notice removed from Food Bank card; Housing card hidden (video pending); expand/collapse click hints added |
 | `beyondsurveys/workwithme.html` | Stripped to form only — may want a brief intro line above the form heading |
 | `beyondsurveys/inkind.html` | Complete (standalone, not in navbar) |

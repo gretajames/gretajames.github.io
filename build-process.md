@@ -372,33 +372,41 @@ The form has more fields than the standard enquiry form: organization descriptio
 
 **Before go-live:** Replace `YOUR_FORMSPREE_ENDPOINT` in the form `action` attribute with the real Formspree endpoint URL.
 
-### Measurement 101 workshop page (`beyondsurveys/measurement101.html`)
+### Measurement 101 workshop pages (eyondsurveys/measurement101.html and measurement101-students.html)
 
-A standalone page announcing the Measurement 101 workshop (10 weeks, February 2 – April 13, 2027). Its address, `gretajames.ca/beyondsurveys/measurement101.html`, is printed on the M4C poster, so **do not rename or move this file**. Like `inkind.html`, it is not in the navbar. Visitors arrive from the poster or from the "Upcoming: Measurement 101 Workshop" card on the Learning Resources page. It has the normal navbar (no item highlighted) and a "← Back to Beyond Surveys home" link.
+Two standalone pages announce the Measurement 101 workshop (10 weeks, February 2 – April 13, 2027): one for non-profit organizations and one for graduate students ("research partners"). They are separate pages because an earlier version with a switch on a single page made it too easy to be on the wrong tab. **measurement101.html is the organization page; its address, gretajames.ca/beyondsurveys/measurement101.html, is printed on the M4C poster, so do not rename or move it.** measurement101-students.html is the student page; Greta sends that link out herself and it is not linked from the site. Like inkind.html, neither page is in the navbar. Organizations arrive from the poster or from the "Upcoming: Measurement 101 Workshop" card on the Learning Resources page (which points at the organization page). Both pages have the normal navbar (no item highlighted) and a "← Back to Beyond Surveys home" link.
 
-**Sections, top to bottom**
+**Sections, top to bottom (same on both pages unless noted)**
 
-- **Hero:** a two-column row (`.hero-layout`) with the heading, dates and intro text on the left and a photo on the right. The small "Measurement for Change · Online workshop" label sits above the row so the top of the photo lines up with the heading. Below the row are the step buttons, the recording and the Important note (see next item).
-- **How the workshop works:** three cream cards (`.steps`) copied from the poster: hands-on training, apply the learnings, 1:1 graduate student guidance.
-- **Step buttons, recording and Important note:** under the hero text and photo, two large side-by-side buttons (`.cta-row`). "Step 1: Watch the info-session below" (green) scrolls down to the recording. "Step 2 · after watching: Register for the workshop" (brown) opens the workshop registration Google Form. They stack on phones. Below them is the "Info-session recording" row (`.recording`): the embedded YouTube player on the left (`.video-embed`) and the "The info session explains" bullets on the right. Under it, the "Important" line (`.important`) is plain wine-coloured text (Patrick Hand, same font as the dates line) on the page background, kept to a single line whose last word ends at the right edge of the Step 2 button (the font size shrinks with the window and the spacing is justified; on phones it wraps normally), saying to watch the recording before registering.
-- **The details:** four short facts (`.facts`): when, time commitment, cost, what you leave with.
-- **Past participants:** the pilot summary, two pull quotes (`blockquote.quote`) and a classroom photo.
+- **Hero:** the small "Measurement for Change · Online workshop" label, the heading and the dates line.
+- **Audience banner:** a full-width cream banner (.aud-banner) with a dark tab (.aud-current) naming who the page is for, and a prompt with a link to the other page (.aud-other): "Not an organization? Apply as a research partner (graduate student) here →" on the organization page and "Not a research partner? Register as an organization here →" on the student page. The dark tab joins a dark line along the bottom of the banner.
+- **Intro row:** a two-column row (.hero-layout) with the intro text, eligibility and the application deadline on the left and a photo on the right.
+- **Step buttons, recording and Important note:** two large side-by-side buttons (.cta-row). "Step 1: Watch the info-session below" (green) scrolls to the recording. "Step 2 · after watching" (brown) opens the Google Form: "Register for the workshop" on the organization page, "Apply to volunteer" on the student page. They stack on phones. Below them is the recording row (.recording): the embedded YouTube player (.video-embed) on the left and "The info session explains" bullets on the right. Under it, the "Important" line (.important) is plain wine-coloured text (Patrick Hand, same font as the dates line), kept to a single line whose last word ends at the right edge of the Step 2 button (the font size shrinks with the window and the spacing is justified; on phones it wraps normally). The --em value in each line's style attribute is the text's width in em; if you reword an Important line, adjust it so the line still fills the width.
+- **How the workshop works:** three cream cards (.steps) from the poster.
+- **The details:** short facts (.facts). Organization page: when, time commitment (2–3 hours per week), cost ( per organization), what you leave with. Student page: when, who can apply, time commitment (3–5 hours per week), cost ("a volunteer opportunity for students"), what you'll gain.
+- **Past participants:** organization quotes and pilot summary on the organization page; two student quotes on the student page; a classroom photo on both.
 - **Questions:** the M4C email and the "Offered by Greta James in collaboration with Measurement 4 Change" line.
 
-**Order rule:** visitors should watch the info session recording before registering, so the page always shows Step 1 (watch) before Step 2 (register). A static page can't lock the register button, so the order and the Important box carry the message. Before the info session happened (Sessions 11 and 12) the page had a single large button that said "Register for the info session" and pointed at a different Google Form; that form is no longer linked.
+**Keeping the two pages in step:** the pages share most text (dates, eligibility, deadline, step cards, "When", photos). When you change one of these, change it in both files. The student page was created by copying the organization page and swapping the audience-specific parts.
 
-**Photos:** `assets/working with laptop.jpg` (hero) and `assets/presenting program design 101 - web.jpg` (past participants, bottom of page). Both are 1400px-wide web copies of much larger originals (5.9MB and 8.8MB), which are kept in `assets/` locally but not committed. Large photos slow the page down, so shrink any new photo to about 1400px wide before adding it.
+**Order rule:** visitors should watch the info session recording before registering or applying, so each page shows Step 1 (watch) before Step 2. A static page can't lock the button, so the order and the Important line carry the message.
 
-**Learning Resources link and thumbnail:** the first card on `learning.html` used to point at the old Measurement 101 content on Google Sites. That content is outdated, so the card now announces the workshop and links to this page. The old address is saved in an HTML comment above the card, ready to restore when new content is ready. The card's thumbnail, `assets/Measurement101Page.png`, is a 16:9 screenshot of the top of this page (navbar hidden for the capture). If the hero text, photo or button changes noticeably, retake the screenshot so the thumbnail still matches the page.
+**Photos:** ssets/working with laptop.jpg (intro) and ssets/presenting program design 101 - web.jpg (past participants). Both are 1400px-wide web copies of much larger originals, which are kept in ssets/ locally but not committed. Shrink any new photo to about 1400px wide before adding it.
 
-**Page-specific styles** live in the `<style>` block at the top of the file, after the shared `style.css` link.
+**Learning Resources link and thumbnail:** the first card on learning.html used to point at the old Measurement 101 content on Google Sites. That content is outdated, so the card now announces the workshop and links to the organization page. The old address is saved in an HTML comment above the card. The card's thumbnail, ssets/Measurement101Page.png, is a 16:9 screenshot of the top of the organization page (navbar hidden for the capture). Retake it if the top of the page changes noticeably.
 
+**Page-specific styles** live in the <style> block at the top of each file, after the shared style.css link.
 ---
 
 ## How to make common changes
 
+### Swap a workshop info-session video
+In eyondsurveys/measurement101.html (organization) or measurement101-students.html (student), find the <iframe> inside the recording section and change the video ID at the end of its src (organization IN7KyTau8mY, student ygw2HOFwTq0). Check the bullets next to it still describe the video.
+
+### Change the application deadline
+Search for Deadline: in both measurement101 pages and change the date in each (currently December 17, 2026).
 ### Update the Measurement 101 workshop details
-Open `beyondsurveys/measurement101.html`. The info session recording date is in `<p class="info-when">`. The cost, time commitment and eligibility text are inside the `.facts` block under "The details". The eligibility sentence also appears in the hero (`.hero-text`), so change it in both places. Search for "UTC" to find the time zone wording.
+Open `beyondsurveys/measurement101.html`. The cost, time commitment and eligibility text are inside the `.facts` block under "The details". The eligibility sentence also appears in the intro text (`.hero-text`), so change it in both places, and in both measurement101 pages. Search for "UTC" to find the time zone wording.
 
 ### Change the workshop registration link on the Measurement 101 page
 Search for `docs.google.com/forms` in `beyondsurveys/measurement101.html`. The registration link appears once (the Step 2 "Register for the workshop" button in the hero). Change it there.
