@@ -6,6 +6,14 @@ All project spec, content, and styling notes are in `project-spec.md`.
 
 ## BUILD LOG
 
+### Session 15 — 2026-12-10
+
+**Completed**
+
+* Separate deadlines: organization page now says "organizations register by December 11, 2026"; student page says "students apply by December 17, 2026" (replaces the shared December 17 wording).
+* Organization quotes made anonymous ("Past organization participant"). `portfolio.html` still names organizations beside its quotes (not changed).
+
+---
 ### Session 14 — 2026-12-02 to 2026-12-03
 
 **Completed**

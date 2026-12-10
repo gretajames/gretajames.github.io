@@ -52,7 +52,7 @@ All Beyond Surveys pages load `beyondsurveys/style.css` as their first styleshee
 
 > **Sync warning:** Update this section during every session wrap-up. It mirrors the most recent BUILD LOG entry in `project-notes.md` — keep them in sync.
 
-As of Session 14 (2026-12-03, separate student page committed):
+As of Session 15 (2026-12-10, separate deadlines: orgs Dec 11, students Dec 17; org quotes anonymous):
 
 | File | Status |
 |------|--------|

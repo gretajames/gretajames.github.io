@@ -404,7 +404,7 @@ Two standalone pages announce the Measurement 101 workshop (10 weeks, February 2
 In eyondsurveys/measurement101.html (organization) or measurement101-students.html (student), find the <iframe> inside the recording section and change the video ID at the end of its src (organization IN7KyTau8mY, student ygw2HOFwTq0). Check the bullets next to it still describe the video.
 
 ### Change the application deadline
-Search for Deadline: in both measurement101 pages and change the date in each (currently December 17, 2026).
+Search for `Deadline:` in each measurement101 page. The two dates differ: organizations register by December 11, 2026 (`measurement101.html`); students apply by December 17, 2026 (`measurement101-students.html`).
 ### Update the Measurement 101 workshop details
 Open `beyondsurveys/measurement101.html`. The cost, time commitment and eligibility text are inside the `.facts` block under "The details". The eligibility sentence also appears in the intro text (`.hero-text`), so change it in both places, and in both measurement101 pages. Search for "UTC" to find the time zone wording.
 
